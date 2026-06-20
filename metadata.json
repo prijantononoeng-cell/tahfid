@@ -1,0 +1,8 @@
+{
+  "name": "Tahfidz Master",
+  "description": "Sistem penilaian tahfidz quran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
